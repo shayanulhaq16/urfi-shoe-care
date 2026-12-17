@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://urfi-show-care.vercel.app/sitemap.xml

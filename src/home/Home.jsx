@@ -1,6 +1,8 @@
 import { Link } from "react-router";
-import "../styles/Home.css";
 import products from "../data/products";
+import SEO from "../components/SEO";
+import Schema from "../components/Schema";
+import "../styles/Home.css";
 
 // const products = [
 //     {
@@ -34,6 +36,13 @@ import products from "../data/products";
 
 function Home() {
     return (
+        <>
+    <SEO
+        title="Urfi Show Care | Premium Shoe Care Products"
+        description="Explore premium shoe care products to clean, protect and maintain your footwear. Discover quality shoe cleaners, polish and protection products."
+        path="/"
+    />
+    <Schema />
         <div className="website">
 
 
@@ -150,8 +159,10 @@ function Home() {
 
             </main>
 
-        </div>
+               </div>
+    </>
     );
+    
 }
 
 export default Home;

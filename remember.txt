@@ -5,3 +5,10 @@ Home
 Products
 Product details
 contact us
+
+
+
+
+Learning:
+useLocation from react-router
+useParam from react-router

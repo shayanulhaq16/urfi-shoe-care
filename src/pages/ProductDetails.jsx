@@ -1,4 +1,5 @@
 import { useParams } from "react-router";
+import SEO from "../components/SEO";
 import products from "../data/products";
 import "../styles/ProductDetails.css";
 
@@ -15,7 +16,12 @@ function ProductDetails() {
 
 
     return (
-
+<>
+    <SEO
+        title={`${product.name} | Urfi Show Care`}
+        description={`${product.description} Buy ${product.name} from Urfi Show Care.`}
+        path={`/product/${product.id}`}
+    />
 
         <main className="product-details-page">
 
@@ -136,8 +142,8 @@ function ProductDetails() {
 
             </section>
 
-        </main>
-
+              </main>
+    </>
     );
 }
 
