@@ -1,4 +1,4 @@
-export const products = [
+const products = [
     {
         id: "pro-1",
         name: "Premium Shoe Polish",
