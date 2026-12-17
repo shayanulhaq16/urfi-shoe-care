@@ -136,9 +136,9 @@ function Home() {
 
                                     <div className="product-bottom">
                                         <strong>{product.price}</strong>
-                                        <a href="#contact" aria-label={`Inquire about ${product.name}`}>
+                                        <Link to={"/productdetail"} aria-label={`Inquire about ${product.name}`}>
                                             View Details <span>↗</span>
-                                        </a>
+                                        </Link>
                                     </div>
                                 </div>
                             </article>
