@@ -12,10 +12,10 @@ export default function Products() {
   return (
     <>
       <SEO
-        title="Our Products | Urfi Show Care"
-        description="Explore the Urfi Show Care product collection, including footwear, accessories, bags, electronics and fragrances."
-        path="/products"
-      />
+    title="Our Products | Urfi Shoe Care"
+    description="Explore Urfi Shoe Care's collection of premium shoe care products. Keep your shoes clean, protected, and looking their best."
+    path="/products"
+/>
       <section className="products-section" id="products">
 
         <div className="section-top">
@@ -36,32 +36,32 @@ export default function Products() {
         </div>
 
         <div className="product-grid">
-                            {products.map((product) => (
-                                <article className="product-card" key={product.id}>
-                                    <div className="product-image">
-                                        <img src={product.image} alt={product.name} />
+          {products.map((product) => (
+            <article className="product-card" key={product.id}>
+              <div className="product-image">
+                <img src={product.image} alt={product.name} />
 
-                                        <span className="product-category">
-                                            {product.category}
-                                        </span>
-                                    </div>
+                <span className="product-category">
+                  {product.category}
+                </span>
+              </div>
 
-                                    <div className="product-info">
-                                        <div>
-                                            <h3>{product.name}</h3>
-                                            <p>{product.description}</p>
-                                        </div>
+              <div className="product-info">
+                <div>
+                  <h3>{product.name}</h3>
+                  <p>{product.description}</p>
+                </div>
 
-                                        <div className="product-bottom">
-                                            <strong>{product.price} Rs.</strong>
-                                            <Link to={`/product/${product.id}`} aria-label={`Inquire about ${product.name}`}>
-                                                View Details <span>↗</span>
-                                            </Link>
-                                        </div>
-                                    </div>
-                                </article>
-                            ))}
-                        </div>
+                <div className="product-bottom">
+                  <strong>{product.price} Rs.</strong>
+                  <Link to={`/product/${product.id}`} aria-label={`Inquire about ${product.name}`}>
+                    View Details <span>↗</span>
+                  </Link>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
     </>
   );

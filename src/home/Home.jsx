@@ -38,7 +38,7 @@ function Home() {
     return (
         <>
             <SEO
-                title="Urfi Show Care | Premium Shoe Care Products"
+                title="Urfi Shoe Care | Premium Shoe Care Products"
                 description="Explore premium shoe care products to clean, protect and maintain your footwear. Discover quality shoe cleaners, polish and protection products."
                 path="/"
             />
