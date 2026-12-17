@@ -1,6 +1,5 @@
 
-import React from "react";
-import "./Products.css";
+import "../styles/Products.css";
 
 export default function Products() {
   return (
