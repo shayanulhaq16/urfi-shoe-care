@@ -1,35 +1,36 @@
 import { Link } from "react-router";
 import "../styles/Home.css";
+import products from "../data/products";
 
-const products = [
-    {
-        id: 1,
-        name: "Leather Cleaner",
-        description: "Deep cleans and restores leather.",
-        price: "$12.99",
-        image:
-            "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700",
-        category: "CLEANING",
-    },
-    {
-        id: 2,
-        name: "Premium Shoe Polish",
-        description: "Adds a lasting shine and protection.",
-        price: "$9.99",
-        image:
-            "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=700",
-        category: "POLISH",
-    },
-    {
-        id: 3,
-        name: "Water Repellent",
-        description: "Helps protect shoes from water and stains.",
-        price: "$14.99",
-        image:
-            "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700",
-        category: "PROTECTION",
-    },
-];
+// const products = [
+//     {
+//         id: 1,
+//         name: "Leather Cleaner",
+//         description: "Deep cleans and restores leather.",
+//         price: "$12.99",
+//         image:
+//             "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=700",
+//         category: "CLEANING",
+//     },
+//     {
+//         id: 2,
+//         name: "Premium Shoe Polish",
+//         description: "Adds a lasting shine and protection.",
+//         price: "$9.99",
+//         image:
+//             "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=700",
+//         category: "POLISH",
+//     },
+//     {
+//         id: 3,
+//         name: "Water Repellent",
+//         description: "Helps protect shoes from water and stains.",
+//         price: "$14.99",
+//         image:
+//             "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700",
+//         category: "PROTECTION",
+//     },
+// ];
 
 function Home() {
     return (
@@ -136,7 +137,7 @@ function Home() {
 
                                     <div className="product-bottom">
                                         <strong>{product.price}</strong>
-                                        <Link to={"/productdetail"} aria-label={`Inquire about ${product.name}`}>
+                                        <Link to={`/product/${product.id}`} aria-label={`Inquire about ${product.name}`}>
                                             View Details <span>↗</span>
                                         </Link>
                                     </div>

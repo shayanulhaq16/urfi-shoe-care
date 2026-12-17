@@ -1,8 +1,22 @@
-
+import { useParams } from "react-router";
+import products from "../data/products";
 import "../styles/ProductDetails.css";
 
 function ProductDetails() {
+
+
+    const { id } = useParams();
+
+    const product = products.find(item => item.id === id);
+
+    if (!product) {
+        return <h2>Product Not Found</h2>;
+    }
+
+
     return (
+
+
         <main className="product-details-page">
 
             {/* BREADCRUMB */}
@@ -11,7 +25,7 @@ function ProductDetails() {
                 <span>/</span>
                 <a href="/products">Products</a>
                 <span>/</span>
-                <span>Premium Shoe Polish</span>
+                <span>{product.name}</span>
             </div>
 
             {/* PRODUCT DETAILS */}
@@ -24,10 +38,9 @@ function ProductDetails() {
                         <span className="product-sale-tag">BEST SELLER</span>
 
                         <img
-                            src="/images/product-1.jpg"
-                            alt="Premium Shoe Polish"
+                            src={product.image}
+                            alt={product.name}
                         />
-                        {/* // asal image aye gi */}
                     </div>
 
                 </div>
@@ -40,14 +53,10 @@ function ProductDetails() {
                         URFI PREMIUM COLLECTION
                     </div>
 
-                    <h1>
-                        Premium <span>Shoe Polish</span>
-                    </h1>
+                    <h1>{product.name}</h1>
 
                     <p className="product-description">
-                        Give your shoes the care they deserve. Our premium
-                        shoe polish restores natural shine, enhances colour,
-                        and keeps your leather looking elegant.
+                        {product.description}
                     </p>
 
                     <div className="product-rating">
@@ -56,33 +65,11 @@ function ProductDetails() {
                     </div>
 
                     <div className="product-price">
-                        <strong>Rs. 450</strong>
-                        <del>Rs. 550</del>
-                        <span>18% OFF</span>
+                        <strong>Rs. {product.price}</strong>
+                        <del>Rs. {product.oldPrice}</del>
                     </div>
 
                     <div className="product-divider"></div>
-
-                    {/* PRODUCT FEATURES */}
-                    {/* <div className="product-features">
-
-                        <div>
-                            <span>01</span>
-                            <p>Rich Colour Restoration</p>
-                        </div>
-
-                        <div>
-                            <span>02</span>
-                            <p>Long-Lasting Shine</p>
-                        </div>
-
-                        <div>
-                            <span>03</span>
-                            <p>Leather Protection</p>
-                        </div>
-
-                    </div> */}
-
 
                     {/* WHATSAPP ORDER BUTTON */}
                     <div className="product-actions">
@@ -123,11 +110,7 @@ function ProductDetails() {
                     <div>
                         <span>01</span>
                         <h3>Description</h3>
-                        <p>
-                            Specially designed to restore the appearance
-                            of leather shoes and maintain their natural
-                            beauty.
-                        </p>
+                        <p>{product.description}</p>
                     </div>
 
                     <div>
@@ -154,6 +137,7 @@ function ProductDetails() {
             </section>
 
         </main>
+
     );
 }
 
