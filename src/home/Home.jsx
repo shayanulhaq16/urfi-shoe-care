@@ -115,9 +115,6 @@ function Home() {
                             </p>
                         </div>
 
-                        <span className="collection-number">
-                            01 — 03
-                        </span>
                     </div>
 
                     <div className="product-grid">
@@ -139,9 +136,9 @@ function Home() {
 
                                     <div className="product-bottom">
                                         <strong>{product.price}</strong>
-                                        <a href="#contact" aria-label={`Inquire about ${product.name}`}>
-                                            Inquire <span>↗</span>
-                                        </a>
+                                        <Link to={"/productdetail"} aria-label={`Inquire about ${product.name}`}>
+                                            View Details <span>↗</span>
+                                        </Link>
                                     </div>
                                 </div>
                             </article>
