@@ -33,9 +33,6 @@ export default function Products() {
             </p>
           </div>
 
-          <span className="collection-number">
-            01 — 06
-          </span>
         </div>
 
         <div className="product-grid">
@@ -56,7 +53,7 @@ export default function Products() {
                                         </div>
 
                                         <div className="product-bottom">
-                                            <strong>{product.price}</strong>
+                                            <strong>{product.price} Rs.</strong>
                                             <Link to={`/product/${product.id}`} aria-label={`Inquire about ${product.name}`}>
                                                 View Details <span>↗</span>
                                             </Link>
