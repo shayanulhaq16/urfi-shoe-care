@@ -12,10 +12,10 @@ export default function Products() {
   return (
     <>
       <SEO
-    title="Our Products | Urfi Shoe Care"
-    description="Explore Urfi Shoe Care's collection of premium shoe care products. Keep your shoes clean, protected, and looking their best."
-    path="/products"
-/>
+        title="Our Products | Urfi Shoe Care"
+        description="Explore Urfi Shoe Care's collection of premium shoe care products. Keep your shoes clean, protected, and looking their best."
+        path="/products"
+      />
       <section className="products-section" id="products">
 
         <div className="section-top">
@@ -41,9 +41,9 @@ export default function Products() {
               <div className="product-image">
                 <img src={product.image} alt={product.name} />
 
-                <span className="product-category">
+                {/* <span className="product-category">
                   {product.category}
-                </span>
+                </span> */}
               </div>
 
               <div className="product-info">

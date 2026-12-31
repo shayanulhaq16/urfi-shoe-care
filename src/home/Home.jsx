@@ -103,31 +103,33 @@ function Home() {
                         </div>
 
                         <div className="product-grid">
-                            {products.map((product) => (
-                                <article className="product-card" key={product.id}>
-                                    <div className="product-image">
-                                        <img src={product.image} alt={product.name} />
+                            {products.map((product) => {
+                                return (
+                                    <article className="product-card" key={product.id}>
+                                        <div className="product-image">
+                                            <img src={product.image} alt={product.name} />
 
-                                        <span className="product-category">
+                                            {/* <span className="product-category">
                                             {product.category}
-                                        </span>
-                                    </div>
-
-                                    <div className="product-info">
-                                        <div>
-                                            <h3>{product.name}</h3>
-                                            <p>{product.description}</p>
+                                        </span> */}
                                         </div>
 
-                                        <div className="product-bottom">
-                                            <strong>{product.price} Rs.</strong>
-                                            <Link to={`/product/${product.id}`} aria-label={`Inquire about ${product.name}`}>
-                                                View Details <span>↗</span>
-                                            </Link>
+                                        <div className="product-info">
+                                            <div>
+                                                <h3>{product.name}</h3>
+                                                <p>{product.description}</p>
+                                            </div>
+
+                                            <div className="product-bottom">
+                                                <strong>{product.price} Rs.</strong>
+                                                <Link to={`/product/${product.id}`} aria-label={`Inquire about ${product.name}`}>
+                                                    View Details <span>↗</span>
+                                                </Link>
+                                            </div>
                                         </div>
-                                    </div>
-                                </article>
-                            ))}
+                                    </article>
+                                )
+                            })}
                         </div>
                     </section>
 

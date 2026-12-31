@@ -23,6 +23,14 @@ const products = [
         image: "/images/product-3.png",
         description: "Keeps leather soft, smooth and protected.",
     },
+    {
+        id: "pro-4",
+        name: "Leather Conditioner",
+        price: 500,
+        oldPrice: 600,
+        image: "/images/product-4.png",
+        description: "Keeps leather soft, smooth and protected.",
+    },
 ];
 
 export default products;
