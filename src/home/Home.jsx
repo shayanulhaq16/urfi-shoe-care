@@ -103,7 +103,9 @@ function Home() {
                         </div>
 
                         <div className="product-grid">
-                            {products.map((product) => {
+                            {products
+                            .filter((_, index) => index < 3)
+                            .map((product) => {
                                 return (
                                     <article className="product-card" key={product.id}>
                                         <div className="product-image">
