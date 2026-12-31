@@ -85,7 +85,7 @@ function ProductDetails() {
                         {/* WHATSAPP ORDER BUTTON */}
                         <div className="product-actions">
                             <a
-                                href="YOUR_WHATSAPP_LINK"
+                                href="https://wa.me/923131070322"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="whatsapp-order-button"
