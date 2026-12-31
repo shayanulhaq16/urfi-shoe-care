@@ -537,3 +537,17 @@
     }
 
 }
+
+.price-updated {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #857b72;
+}
+
+.price-updated span {
+    color: #79583f;
+    font-size: 14px;
+}

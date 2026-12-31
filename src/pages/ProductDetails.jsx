@@ -1,4 +1,5 @@
 import { useParams } from "react-router";
+import { FiCalendar } from "react-icons/fi";
 import SEO from "../components/SEO";
 import products from "../data/products";
 import "../styles/ProductDetails.css";
@@ -73,6 +74,10 @@ function ProductDetails() {
                         <div className="product-price">
                             <strong>Rs. {product.price}</strong>
                             <del>Rs. {product.oldPrice}</del>
+                        </div>
+                        <div className="price-updated">
+                            <FiCalendar size={14} />
+                            <span>Price last updated: 31 Dec 2026</span>
                         </div>
 
                         <div className="product-divider"></div>
