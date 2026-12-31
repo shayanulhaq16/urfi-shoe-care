@@ -1,4 +1,5 @@
 import { useParams } from "react-router";
+import { FiCalendar } from "react-icons/fi";
 import SEO from "../components/SEO";
 import products from "../data/products";
 import "../styles/ProductDetails.css";
@@ -74,13 +75,17 @@ function ProductDetails() {
                             <strong>Rs. {product.price}</strong>
                             <del>Rs. {product.oldPrice}</del>
                         </div>
+                        <div className="price-updated">
+                            <FiCalendar size={14} />
+                            <span>Price last updated: {product.updatedAt}</span>
+                        </div>
 
                         <div className="product-divider"></div>
 
                         {/* WHATSAPP ORDER BUTTON */}
                         <div className="product-actions">
                             <a
-                                href="YOUR_WHATSAPP_LINK"
+                                href="https://wa.me/923131070322"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="whatsapp-order-button"
