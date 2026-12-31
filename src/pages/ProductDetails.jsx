@@ -77,7 +77,7 @@ function ProductDetails() {
                         </div>
                         <div className="price-updated">
                             <FiCalendar size={14} />
-                            <span>Price last updated: 31 Dec 2026</span>
+                            <span>Price last updated: {product.updatedAt}</span>
                         </div>
 
                         <div className="product-divider"></div>
